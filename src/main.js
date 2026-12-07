@@ -17,7 +17,7 @@ const SOURCES = [
   {
     group: "International",
     key: "international",
-    url: "https://www.bcci.tv/videos?category=highlights&tags=international,men",
+    url: "https://www.zee5.com/sports",
   },
 ];
 
